@@ -264,7 +264,7 @@ pre.mermaid{cursor:zoom-in}
   </div>
   <div class="callout tip"><div class="t">💡 双轨定位(收尾周版)</div>
   <strong>🟢 已领先(M1 已达成)</strong>:P1 v1.0 出厂三件套齐全(README/录屏/复盘)、稳定性 10/10、四场景演练、--verbose 观测、简历条目 v1。<br>
-  <strong>🟡 本周要补齐的</strong>:① 强制收尾护栏从未真实触发(D3 遗留,今天用 mock 单测清偿);② 知识散在 9 册详解里,没有收拢成「自己的文档」;③ 三篇精读未读;④ 演示资产(GIF/README 数据)需按 v1.1 打磨更新。</div>
+  <strong>🟡 本周要补齐的</strong>:① 强制收尾护栏从未真实触发(D3 遗留,今天用 mock 单测清偿);② 知识散在 14 册详解里(W1×6+W2×5+W3×3),没有收拢成「自己的文档」;③ 三篇精读未读;④ 演示资产(GIF/README 数据)需按 v1.1 打磨更新。</div>
 </section>
 
 <!-- ============ 01 本周总览 ============ -->
@@ -339,7 +339,7 @@ flowchart TD
   <h3>动手块(约 2h)</h3>
   <ul class="links">
     <li>演示资产定稿判定:README 硬数据是否更新到 v1.1?GIF 里的演示命令是否与 README 复现命令同一条?录屏是否需要重录(标准见 W2-D5 详解册第 03 章合格标准)</li>
-    <li>面试 Q1(「描述你做过的 Agent 项目」)/Q8(「Workflow 和 Agent 怎么选」)各写 200 字草稿,进 notes/interview-drafts.md</li>
+    <li>面试 Q1(「Agent 和 Workflow 怎么选?」)/Q8(「多 Agent 编排什么时候值得用?」)各写 200 字草稿——正是总册标注的「文章答案源头」两题,进 <code>notes/interview-drafts.md</code>(模板已入仓)</li>
     <li>commit:演示资产 + 笔记</li>
   </ul>
   <h3>今日自测</h3>
@@ -355,7 +355,7 @@ flowchart TD
   <h3>学习块 · 三态标注(约 2h)</h3>
   <ul class="links">
     <li>总册第 05-08 章逐节三态:✅ 能对新人讲清 / 🌐 模糊(能认出不能讲) / ⬜ 空白——🌐 和 ⬜ 是今天的作业清单</li>
-    <li>9 册详解册(W1-D2~D7 + W2-D1~D5)每册末尾补「三句话笔记」:这三句话是你自己的,不是抄摘要</li>
+    <li>14 册详解册(W1×6 + W2×5 + W3×3)每册末尾补「三句话笔记」:这三句话是你自己的,不是抄摘要</li>
     <li>源码走读:从 <code>w1/d7/w1-cli/main.ts</code> 读到 <code>w3/d1/p1-cli/main.ts</code>,列出演化点清单(参数化/白名单/verbose/测试)——这份清单就是「迭代能力」的面试证据</li>
   </ul>
   <h3>动手块(约 2h)</h3>
@@ -449,14 +449,14 @@ flowchart TD
     <thead><tr><th>编号</th><th>章节</th><th>待补详版内容</th><th>建议补齐时点</th><th>状态</th></tr></thead>
     <tbody>
       <tr><td>W3-D1</td><td>P1 打磨与缺项清偿</td><td>✅ 已补 · 独立成册《W3-D1 · P1 打磨与护栏单测》(存放 Week3/Day1/):打磨决策表 / guardrails 六用例精讲(含 find-delete 事故复盘)/ 缺项清偿协议 / 演示复检标准;代码已入仓 w3/d1/p1-cli/(pnpm start-w3d1)</td><td>—</td><td style="color:#0b7d5c;font-weight:700">已完成</td></tr>
-      <tr><td>W3-D2</td><td>演示优化 + 精读</td><td>精读对照表(五模式 ↔ p1-cli 映射)+ 面试 Q1/Q8 草稿模板</td><td>D2 之前</td><td style="color:#9a6c07">可按需补</td></tr>
-      <tr><td>W3-D3</td><td>知识体系复盘</td><td>三态标注工作底稿 + 源码走读路线图</td><td>D3 之前</td><td style="color:#9a6c07">可按需补</td></tr>
-      <tr><td>W3-D4</td><td>MCP 预习</td><td>视频笔记模板 + Context Eng 阅读卡</td><td>D4 之前</td><td style="color:#9a6c07">可按需补</td></tr>
-      <tr><td>W3-D5</td><td>总结与封版</td><td>stage1-summary 结构模板 + 封版确认单</td><td>D5 之前</td><td style="color:#9a6c07">可按需补</td></tr>
+      <tr><td>W3-D2</td><td>演示优化 + 精读</td><td>✅ 已补 · 独立成册《W3-D2 · 演示定稿与 Effective Agents 精读》(存放 Week3/Day2/):光谱导读 / 五模式 × p1-cli 对照参考答案(串行 tool_calls、zod 自愈两处真实决策)/ Q1/Q8 草稿工作坊 / README v1.1 定稿;notes/ 两份模板已入仓</td><td>—</td><td style="color:#0b7d5c;font-weight:700">已完成</td></tr>
+      <tr><td>W3-D3</td><td>知识体系复盘</td><td>✅ 已补 · 独立成册《W3-D3 · 知识体系复盘》(存放 Week3/Day3/):三态标注法与底稿 / 14 册笔记清单 / 源码走读路线图(真实 diff)/ Q2 白板练习;底稿与骨架参考答案已入仓 notes/ 与 w3/d3/</td><td>—</td><td style="color:#0b7d5c;font-weight:700">已完成</td></tr>
+      <tr><td>W3-D4</td><td>MCP 预习</td><td>✅ 已补 · 独立成册《W3-D4 · MCP 预习与 Context Eng 开读》(存放 Week3/Day4/):M×N 概念地图 / FC↔MCP 同构之桥 / dump-tools 工具视野实操 / 阅读卡;notes 两模板与 dump 脚本已入仓(start-w3d4)</td><td>—</td><td style="color:#0b7d5c;font-weight:700">已完成</td></tr>
+      <tr><td>W3-D5</td><td>总结与封版</td><td>✅ 已补 · 独立成册《W3-D5 · 阶段一总结与封版》(存放 Week3/Day5/):封版动作与 git tag / summary 四节写法 / OpenAI Guide 对照三问 / 四级终检表;封版拷贝 w3/d5/p1-cli 与 notes 双模板已入仓(start-w3d5)</td><td>—</td><td style="color:#0b7d5c;font-weight:700">已完成</td></tr>
     </tbody>
   </table></div>
-  <div class="callout tip"><div class="t">🚀 开工</div>
-  从 D1 开始:跑 <code>pnpm start-w3d1</code>,读《W3-D1 详解》。本周结束后,阶段一关账——你的第一个 Agent 项目从「能跑」到「扎实」,简历条目也该升到 v1.1 了。</div>
+  <div class="callout ok" style="border-color:#bfe8d7;background:#f2fbf7"><div class="t" style="color:#0b7d5c">🎉 W3 补齐清单全绿</div>
+  五册详解全部上架:D1 护栏单测 / D2 光谱精读 / D3 知识复盘 / D4 MCP 预习 / D5 封版;代码与模板(w3/d1~d5 + notes 六件)全部入仓。按当天详解册推进,周五封版 v1.1,阶段一关账。</div>
 </section>
 
 <footer style="padding:48px 0 64px;text-align:center;color:var(--text-3);font-size:13px;border-top:1px solid var(--border);margin-top:56px">
