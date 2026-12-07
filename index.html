@@ -316,13 +316,18 @@ footer{padding:40px 0 56px;text-align:center;color:var(--text-3);font-size:13px;
 </section>
 
 <section>
-  <h2><span class="chip">五</span>Week5+ · 后续周次(按进度上架)</h2>
-  <p class="sec-desc">W5(11-30 → 12-06)Context Engineering 正课:压缩/隔离进 P2 组件;W6(12-07 → 12-13)P2 收口达成 M2。对 Claude 说「开始 WX」即生成分册。</p>
+  <h2><span class="chip">五</span>Week5 · 上下文压缩(一天版 · 12-07)</h2>
+  <p class="sec-desc">为追进度,原一周的 Context Engineering 压成一天:概念跳过,只留十条结论和机制层的坑;Session 解冻,实现测量与两档压缩,真模型对照实验。第三档结构化摘要挪到 W6,随 P2 v1.0 一起做。</p>
   <div class="cards">
+    <a class="card" target="_blank" rel="noopener" href="Week5/W5-上下文压缩-一天版-学习手册.html">
+      <div class="t">🗜️ W5 · 上下文压缩:十条结论 + 一个最小实验</div>
+      <div class="d">十条结论(测量 / 压缩阶梯 / 不可压的三样 / 压缩代价);自测三题与点评;context.ts 测量与两档压缩、发送前校验;单测复现「按最近 N 条切会 400」;实测发现压缩有地板、最激进配置省 24% token 却任务失败;Q3 素材与 W6 调整。</div>
+      <div class="meta"><span class="doing">📦 待学(12-07)</span><span>代码已入仓 w5/d1/p2-cli</span><span>单测 19/19 · 真模型 5 次运行</span></div>
+    </a>
     <div class="card empty">
-      <div class="t">🌱 Week5+ · 后续(待排期)</div>
-      <div class="d">W5-6 完成 P2(MCP + 上下文压缩,M2)→ W7-11 阶段三(框架与全栈项目 P3)→ W12-16 阶段四 → W17-20 深化 → W21-26 求职。</div>
-      <div class="meta"><span>远期</span></div>
+      <div class="t">🌱 Week6+ · 后续(待排期)</div>
+      <div class="d">W6 P2 v1.0(结构化摘要压缩 + 社区 MCP server + 同轮工具并行 + 三条验收,M2)→ W7-11 阶段三(框架与全栈项目 P3)→ W12-16 阶段四 → W17-20 深化 → W21-26 求职。</div>
+      <div class="meta"><span>说「开始 W6」生成</span></div>
     </div>
   </div>
 </section>
@@ -341,19 +346,21 @@ footer{padding:40px 0 56px;text-align:center;color:var(--text-3);font-size:13px;
 │   ├── W2-Agent循环产品化与P1-学习手册.html <span class="c"># 周分册(M1 已提前达成)</span>
 │   └── <span class="h">Day1/ ~ Day5/</span> 详解册 ×5  <span class="c"># 补齐清单全绿</span>
 ├── <span class="h">Week3/</span>
-    ├── W3-P1收尾与阶段一封版-学习手册.html <span class="c"># 周分册(收尾周)</span>
-    ├── <span class="h">Day1/</span> W3-D1详解-P1打磨与护栏单测.html  <span class="c"># 代码日</span>
-    ├── <span class="h">Day2/</span> W3-D2详解-演示定稿与EffectiveAgents精读.html  <span class="c"># 精读日</span>
-    ├── <span class="h">Day3/</span> W3-D3详解-知识体系复盘.html  <span class="c"># 复盘日</span>
-    ├── <span class="h">Day4/</span> W3-D4详解-MCP预习与ContextEng开读.html  <span class="c"># 预习日</span>
-    └── <span class="h">Day5/</span> W3-D5详解-阶段一总结与封版.html  <span class="c"># 封版日 · 阶段一完</span>
-└── <span class="h">Week4/</span>
-    ├── W4-MCP实战与P2奠基-学习手册.html <span class="c"># 周分册(MCP 实战 · 阶段二开篇)</span>
-    ├── <span class="h">Day1/</span> W4-D1详解-MCP协议日-裸写JSON-RPC.html  <span class="c"># 协议日 · mcp-mini 已入仓</span>
-    ├── <span class="h">Day2/</span> W4-D2详解-SDK上手与文件系统server.html  <span class="c"># SDK 日 · mcp-fs-server 已入仓</span>
-    ├── <span class="h">Day3/</span> W4-D3详解-shell-server与能力级白名单.html  <span class="c"># 防线日 · mcp-shell-server 已入仓</span>
-    ├── <span class="h">Day4/</span> W4-D4详解-client集成与P2雏形.html  <span class="c"># 集成日 · p2-cli 已入仓</span>
-    └── <span class="h">Day5/</span> W4-D5详解-外部API-server与周收口.html  <span class="c"># 收官日 · mcp-http-server 已入仓 · W4 完</span></div>
+│   ├── W3-P1收尾与阶段一封版-学习手册.html <span class="c"># 周分册(收尾周)</span>
+│   ├── <span class="h">Day1/</span> W3-D1详解-P1打磨与护栏单测.html  <span class="c"># 代码日</span>
+│   ├── <span class="h">Day2/</span> W3-D2详解-演示定稿与EffectiveAgents精读.html  <span class="c"># 精读日</span>
+│   ├── <span class="h">Day3/</span> W3-D3详解-知识体系复盘.html  <span class="c"># 复盘日</span>
+│   ├── <span class="h">Day4/</span> W3-D4详解-MCP预习与ContextEng开读.html  <span class="c"># 预习日</span>
+│   └── <span class="h">Day5/</span> W3-D5详解-阶段一总结与封版.html  <span class="c"># 封版日 · 阶段一完</span>
+├── <span class="h">Week4/</span>
+│   ├── W4-MCP实战与P2奠基-学习手册.html <span class="c"># 周分册(MCP 实战 · 阶段二开篇)</span>
+│   ├── <span class="h">Day1/</span> W4-D1详解-MCP协议日-裸写JSON-RPC.html  <span class="c"># 协议日 · mcp-mini 已入仓</span>
+│   ├── <span class="h">Day2/</span> W4-D2详解-SDK上手与文件系统server.html  <span class="c"># SDK 日 · mcp-fs-server 已入仓</span>
+│   ├── <span class="h">Day3/</span> W4-D3详解-shell-server与能力级白名单.html  <span class="c"># 防线日 · mcp-shell-server 已入仓</span>
+│   ├── <span class="h">Day4/</span> W4-D4详解-client集成与P2雏形.html  <span class="c"># 集成日 · p2-cli 已入仓</span>
+│   └── <span class="h">Day5/</span> W4-D5详解-外部API-server与周收口.html  <span class="c"># 收官日 · mcp-http-server 已入仓 · W4 完</span>
+└── <span class="h">Week5/</span>
+    └── W5-上下文压缩-一天版-学习手册.html <span class="c"># 一天版周分册 · w5/d1/p2-cli 已入仓</span></div>
 </section>
 
 <footer>
